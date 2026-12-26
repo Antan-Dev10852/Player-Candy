@@ -1,0 +1,38 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "candyxp"
+version = "${version}"
+displayName = "${mod_name}"
+description = "Use Cobblemon experience candies on players to gain vanilla experience."
+authors = "Antan"
+
+[[dependencies.candyxp]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.candyxp]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.candyxp]]
+modId = "architectury"
+type = "required"
+versionRange = "[13.0.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.candyxp]]
+modId = "cobblemon"
+type = "required"
+versionRange = "[1.8.4,)"
+ordering = "AFTER"
+side = "BOTH"

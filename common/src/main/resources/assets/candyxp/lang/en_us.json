@@ -1,0 +1,10 @@
+{
+  "message.candyxp.self.points": "+%s experience points",
+  "message.candyxp.self.levels": "+%s experience levels",
+  "message.candyxp.gave.points": "You gave %2$s %1$s experience points",
+  "message.candyxp.gave.levels": "You gave %2$s %1$s experience levels",
+  "message.candyxp.received.points": "%2$s gave you %1$s experience points",
+  "message.candyxp.received.levels": "%2$s gave you %1$s experience levels",
+  "message.candyxp.reloaded": "Candy XP config reloaded",
+  "message.candyxp.reload_failed": "Candy XP config could not be read, keeping the previous settings"
+}

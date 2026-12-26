@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "candyxp",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "Use Cobblemon experience candies on players to gain vanilla experience.",
+  "authors": ["Antan"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["antan.candyxp.fabric.CandyXpFabric"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "architectury": ">=13.0.0",
+    "cobblemon": ">=1.8.4"
+  }
+}

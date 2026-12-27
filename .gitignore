@@ -1,13 +1,20 @@
 # Project exclude paths
 /.gradle/
+/.idea/
 /build/
 /build/classes/java/main/
 /libs/
 /run/
 /neoforge/build/
 /common/build/
+/common/.gradle/
+fabric/run/
+neoforge/run/
 fabric/build/
 fabric/.gradle/
 neoforge/.gradle/
 common/.gradle/
-
+mc264/build/
+mc264/run/
+mc262/run/
+mc262/build/

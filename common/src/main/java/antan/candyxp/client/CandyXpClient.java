@@ -26,6 +26,8 @@ public final class CandyXpClient {
         if (player.getMainHandItem().isEmpty() && player.getOffhandItem().isEmpty()) {
             return;
         }
-        CandyXpNetwork.sendPunchAir();
+        if (CandyXpNetwork.isAvailableOnServer()) {
+            CandyXpNetwork.sendPunchAir();
+        }
     }
 }

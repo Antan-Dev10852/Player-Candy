@@ -13,6 +13,7 @@ import java.io.Writer;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.LinkedHashMap;
+import java.util.Locale;
 import java.util.Map;
 
 public final class CandyXpConfig {
@@ -165,7 +166,7 @@ public final class CandyXpConfig {
         Map<String, CandyEntry> cleaned = new LinkedHashMap<>();
         if (candies != null) {
             for (Map.Entry<String, CandyEntry> entry : candies.entrySet()) {
-                ResourceLocation id = entry.getKey() == null ? null : ResourceLocation.tryParse(entry.getKey().trim().toLowerCase());
+                ResourceLocation id = entry.getKey() == null ? null : ResourceLocation.tryParse(entry.getKey().trim().toLowerCase(Locale.ROOT));
                 if (id == null) {
                     CandyXp.LOGGER.warn("Ignoring invalid candy id '{}'", entry.getKey());
                     continue;
@@ -193,7 +194,7 @@ public final class CandyXpConfig {
         if (value == null) {
             return fallback;
         }
-        ResourceLocation id = ResourceLocation.tryParse(value.trim().toLowerCase());
+        ResourceLocation id = ResourceLocation.tryParse(value.trim().toLowerCase(Locale.ROOT));
         return id == null ? fallback : id.toString();
     }
 

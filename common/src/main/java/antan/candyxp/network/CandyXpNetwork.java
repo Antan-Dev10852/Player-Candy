@@ -27,6 +27,10 @@ public final class CandyXpNetwork {
         );
     }
 
+    public static boolean isAvailableOnServer() {
+        return NetworkManager.canServerReceive(PunchAirPayload.TYPE.id());
+    }
+
     public static void sendPunchAir() {
         NetworkManager.sendToServer(PunchAirPayload.INSTANCE);
     }
